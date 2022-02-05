@@ -4,28 +4,22 @@ Opin Suomea is a small command-line (hobby) Python script to practice Finnish gr
 
 See the README.txt file for more information.
 
-Here are some screenshots of the 0.1 pre-release version:
+**Screenshots of the 0.1 pre-release version**
 
 **Main Menu**
-
 ![Main Menu v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_main_menu_v_0_1.jpg)
 
 **Starting a Round**
-
 ![Starting a round - v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_round_start_v_0_1.jpg)
 
 **Sentence interface**
-
 ![Presentation of a sentence - v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_round_example_v_0_1.jpg)
 
 **If you get it wrong** (which you never will, because you're awesome!)
-
 ![Wrong text entered - v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_round_example-wrong_v_0_1.jpg)
 
 **Preferences**
-
 ![Preferences menu v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_preferences_v_0_1.jpg)
 
 **Database tools menu**
-
 ![Database tools menu - v0.1](https://github.com/F-Stop/opinsuomea/blob/master/screenshots/v0_1/os_database_tools_v_0_1.jpg)
